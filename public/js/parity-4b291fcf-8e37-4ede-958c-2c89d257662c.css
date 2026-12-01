@@ -1,0 +1,23 @@
+/* Parity overrides — reviewed styling changes */
+.site-header .logo { color: #4D6A7A !important; }
+.cart-pill { background-color: #C7D7E5 !important; }
+.site-footer { background-color: #4D6A7A !important; }
+.ha-arch { color: #C7D7E5 !important; }
+.ha-flower { color: #A7B69A !important; }
+.hero .eyebrow { color: #6B7F6B !important; }
+.hero h1 { font-family: 'Fraunces', Georgia, serif !important; }
+.hero h1 { font-size: 64px !important; }
+.hero h1 { color: #4D6A7A !important; }
+.hero .lead { font-size: 19px !important; }
+.hero .btn-primary { background-color: #6B7F6B !important; }
+.hero-actions { gap: 14px !important; }
+.hero-actions { margin-top: 32px !important; }
+.hero .btn-secondary { border-radius: 999px !important; }
+.feature-card h3 { font-family: 'Fraunces', Georgia, serif !important; }
+.features-grid .feature-card:nth-child(2) { border-radius: 24px !important; }
+.section-head h2 { color: #4D6A7A !important; }
+.page-home .product-card h3 { font-size: 20px !important; }
+.page-home .price { color: #4D6A7A !important; }
+.newsletter-inner { background-color: #C7D7E5 !important; }
+.newsletter p { color: #4A5A55 !important; }
+.newsletter .btn-primary { background-color: #6B7F6B !important; }
