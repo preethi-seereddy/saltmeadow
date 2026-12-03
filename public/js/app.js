@@ -1,3 +1,4 @@
+import './parity-25428bce-d02a-4d0a-be29-149f44a0e463.css';
 // Front-end behaviour for the live site: filters, cart and forms.
 (function () {
   const toastEl = document.querySelector('[data-toast]');
